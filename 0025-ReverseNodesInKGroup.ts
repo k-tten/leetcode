@@ -1,6 +1,3 @@
-// i cba ngl
-// https://algo.monster/liteproblems/25
-
 function reverseKGroup(head: ListNode | null, k: number): ListNode | null {
     let dummy = { val: 0, next: head };
     let predecessor = dummy;
